@@ -1,0 +1,32 @@
+LTspice 26.0.2 for MacOS
+Circuit: /Users/KETAN/Documents/LTspice/65nmMOS/CMOS_inverter.net
+Start Time: Fri Nov  6 19:49:03 2026
+Options:ALLOW_AMBIGUOUS_MODELS
+Y:\Documents\LTspice\65nmMOS\CMOS_inverter.net(5): This model has multiple definitions. Choosing one for you, unwisely. (Note: Option "ALLOW_AMBIGUOUS_MODELS" is enabled.)
+M2 VOUT VIN 0 N002 NMOS l=65nm w=1um
+                   ^^^^
+Y:\Documents\LTspice\65nmMOS\CMOS_inverter.net(6): This model has multiple definitions. Choosing one for you, unwisely. (Note: Option "ALLOW_AMBIGUOUS_MODELS" is enabled.)
+M1 N001 VIN VOUT N001 PMOS l=65nm w=2um
+                      ^^^^
+solver = Normal
+Maximum thread count: 8
+tnom = 27
+temp = 27
+method = trap
+WARNING: Node n002 is floating.
+
+Instance "M2": Length shorter than recommended for a level 1 MOSFET.
+Instance "M2": Width narrower than recommended for a level 1 MOSFET.
+Instance "M1": Length shorter than recommended for a level 1 MOSFET.
+Instance "M1": Width narrower than recommended for a level 1 MOSFET.
+Y:\Documents\LTspice\65nmMOS\CMOS_inverter.net(4): Missing value, assuming 0V @ DC.
+
+VIN VIN 0
+^^^^^^^^^
+Total elapsed time: 0.106 seconds.
+
+Files loaded:
+/Users/KETAN/Documents/LTspice/65nmMOS/CMOS_inverter.net
+/Users/KETAN/Library/Application Support/LTspice/Bottles/ltspice/drive_c/users/crossover/AppData/Local/LTspice/lib/cmp/standard.mos
+/Users/KETAN/Documents/LTspice/65nmMOS/65nm_bulk.pm
+
